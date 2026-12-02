@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Jaundice Screening</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+    <div class="logo">
+        JaundiceCare
+    </div>
+
+    <div class="nav-links">
+
+        <a href="/">Home</a>
+        <a href="/detect">Detect</a>
+        <a href="/symptoms">Symptoms</a>
+        <a href="/causes">Causes</a>
+        <a href="/types">Types</a>
+        <a href="/diagnosis">Diagnosis</a>
+        <a href="/treatment">Treatment</a>
+        <a href="/prevention">Prevention</a>
+
+    </div>
+
+</nav>
+
+
+<section class="page-header">
+
+    <h1>AI-Based Jaundice Screening</h1>
+
+    <p>
+        Upload an image for our research screening demonstration.
+    </p>
+
+</section>
+
+
+<section class="content">
+
+
+    <div class="upload-box">
+
+        <h2>Upload an Image</h2>
+
+        <br>
+
+        <p>
+            Select an image that you want the AI model
+            to analyze.
+        </p>
+
+        <br>
+
+
+        <form
+            action="/predict"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <input
+                type="file"
+                name="image"
+                accept="image/*"
+                required
+            >
+
+            <br><br>
+
+            <button type="submit">
+                Analyze Image
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <div class="warning">
+
+        <h2>⚠️ Important Medical Disclaimer</h2>
+
+        <p>
+            This AI system is a research and educational
+            screening tool. Its output must not be interpreted
+            as a medical diagnosis. Proper medical evaluation
+            and appropriate laboratory testing are required
+            to diagnose jaundice.
+        </p>
+
+    </div>
+
+
+</section>
+
+
+<footer>
+
+    <p>
+        Jaundice Detection & Awareness System
+    </p>
+
+    <p>
+        Educational and research purposes only.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
