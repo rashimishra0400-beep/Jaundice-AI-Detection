@@ -7,7 +7,8 @@ import os
 app = Flask(__name__)
 
 # Load trained AI model
-MODEL_PATH = "model/jaundice_eye_model.keras"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, "model", "jaundice_eye_model.keras")
 model = load_model(MODEL_PATH)
 
 
